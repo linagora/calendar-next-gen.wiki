@@ -41,7 +41,7 @@ The code structure inside a module will follow [the architecture introduced in t
 - **Infrastructure:** This layer is responsible for communications with the outside world (sending requests/receiving responses) and storing local data.
   - Repository: A class which implements the Repository Interfaces defined in the Domain Layer. It will call the HTTP Facade to send requests and receive responses and call the Store Facade to store local data.
   - HTTP Facade: A class with methods to send requests and receive responses. It will use the DAV Client library to do so.
-  - Store Facade: A class with methods to interact with the local store which is Vuex.
+  - Store Facade: A class with methods to interact with the local store which is Vuex. It's important that you understand the Facade Pattern (read about it [here](https://refactoring.guru/design-patterns/facade)).
 
 Let's say we have a use case called "Fetch Event Notifications", here's the sequence diagram that depicts the steps and interactions between all the parts inside each layer for this use case:
 
